@@ -24,26 +24,22 @@ export default function Home() {
         <div className="grid w-full max-w-[1048px] grid-cols-1 gap-4 sm:grid-cols-2">
           <Card
             icon_path="/globe.svg"
-            head="Globe"
-            text="Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
+            head="members"
           />
 
           <Card
             icon_path="/users.svg"
-            head="Users"
-            text="Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
+            head="countries"
           />
 
           <Card
             icon_path="/calendar.svg"
-            head="Calendar"
-            text="Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
+            head="events"
           />
 
           <Card
             icon_path="/graph.svg"
-            head="Graph"
-            text="Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam"
+            head="activity"
           />
         </div>
       </section>

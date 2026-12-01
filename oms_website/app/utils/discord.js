@@ -3,7 +3,7 @@
 const axios = require('axios');
 
 export default async function DiscordAPI_call() {
-  const server = 'tTm7cDdBn';
+  const server = 'ourmagicshop';
 
   try {
     const apiResult = await axios.get(
